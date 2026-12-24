@@ -353,6 +353,8 @@ unsupported_commands_by_ecu:
   "DA30":
   - DA30.000030.220885
   - DA30.000030.222962
+  "DA4B":
+  - DA4B.00004B.015B
   "DAC7":
   - DAC7.0000C7.220123
   - DAC7.0000C7.220124
